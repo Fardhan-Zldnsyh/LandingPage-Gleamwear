@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gleamwear</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="landingpage.css" />
+    <script src="https://unpkg.com/lucide@latest"></script>
+  </head>
+  <body>
+    <section id="quick-links">
+      <div class="container">
+        <div class="text-center">
+          <img
+            src="./image/logo_horizontal3.png"
+            alt="Gleamwear"
+            style="
+              max-width: 500px;
+              width: 100%;
+              margin: 0 auto;
+              border-radius: 8px;
+            "
+          />
+          <h2>Find Your Style at Gleam Wear</h2>
+          <p>Begin your fashion journey with our finest collections.</p>
+        </div>
+
+        <div class="grid">
+          <div class="card" onclick="navigate('https://gleamwear.id/')">
+            <div class="icon-bg"><i data-lucide="shopping-bag"></i></div>
+            <h3>Visit Our Shop</h3>
+            <p>Explore our full collection crafted with quality and style</p>
+            <button class="btn">Shop Now</button>
+          </div>
+
+          <div
+            class="card"
+            onclick="navigate('https://www.instagram.com/gleamwear_cp/')"
+          >
+            <div class="icon-bg"><i data-lucide="sparkles"></i></div>
+            <h3>Custom Pieces</h3>
+            <p>Create exclusive designs tailored to your vision</p>
+            <button class="btn">Custom now</button>
+          </div>
+
+          <div
+            class="card"
+            onclick="navigate('https://gleamwear.id/company_profile/')"
+          >
+            <div class="icon-bg"><i data-lucide="building-2"></i></div>
+            <h3>Company Profile</h3>
+            <p>Discover the story and values behind Gleam Wear</p>
+            <button class="btn">View</button>
+          </div>
+
+          <div
+            class="card"
+            onclick="navigate('https://www.instagram.com/gleamwear/')"
+          >
+            <div class="icon-bg"><i data-lucide="instagram"></i></div>
+            <h3>Instagram Shop</h3>
+            <p>Stay inspired with our latest drops and style updates</p>
+            <button class="btn">Shop now</button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <p>&copy; 2025 Gleamwear. All rights reserved.</p>
+    </footer>
+
+    <script>
+      lucide.createIcons();
+      function navigate(url) {
+        window.open(url, "_blank");
+      }
+    </script>
+  </body>
+</html>
